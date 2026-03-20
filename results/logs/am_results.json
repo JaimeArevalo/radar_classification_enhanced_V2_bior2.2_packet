@@ -1,0 +1,58 @@
+{
+    "accuracy": 0.9237559498052791,
+    "recall": 0.9237559498052791,
+    "am_count": 11555,
+    "correctly_classified": 10674,
+    "incorrectly_classified": 881,
+    "classification_report": {
+        "AM_combined": {
+            "precision": 1.0,
+            "recall": 0.9237559498052791,
+            "f1-score": 0.9603670880381484,
+            "support": 11555.0
+        },
+        "BPSK_SATCOM": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "FMCW_Radar Altimeter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "PULSED_Air-Ground-MTI": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "PULSED_Airborne-detection": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "PULSED_Airborne-range": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "accuracy": 0.9237559498052791,
+        "macro avg": {
+            "precision": 0.16666666666666666,
+            "recall": 0.15395932496754652,
+            "f1-score": 0.1600611813396914,
+            "support": 11555.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 0.9237559498052791,
+            "f1-score": 0.9603670880381484,
+            "support": 11555.0
+        }
+    }
+}
